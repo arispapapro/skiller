@@ -1,0 +1,17 @@
+{
+  "name": "skiller",
+  "owner": {
+    "name": "Aristotelis Papaprodromou"
+  },
+  "metadata": {
+    "description": "Personal Claude skills for full stack engineering and engineering management",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "engineering",
+      "source": "./plugins/engineering",
+      "description": "Hands-on full stack engineering skills (Angular, APIs, databases, reviews)"
+    }
+  ]
+}
